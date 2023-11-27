@@ -1,2 +1,3 @@
 Tasks:
-1. Create initial RL bot
+
+[x] Create initial RL bot
